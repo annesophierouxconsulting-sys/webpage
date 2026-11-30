@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Legal notice — Maat</title>
 <meta name="description" content="Legal notice and privacy policy of Maat — CRO audits by Anne-Sophie Roux.">
+<link rel="canonical" href="https://maat.so/en/legal-notice.html">
 <link rel="alternate" hreflang="fr" href="https://maat.so/mentions-legales.html">
 <link rel="alternate" hreflang="en" href="https://maat.so/en/legal-notice.html">
 <link rel="alternate" hreflang="x-default" href="https://maat.so/mentions-legales.html">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../favicon.svg">
 <link rel="preconnect" href="https://calendly.com">
 <link rel="preconnect" href="https://assets.calendly.com">
 <!-- Calendly widget.css non-blocking (same pattern as fonts).
@@ -21,7 +22,11 @@
 </noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=DM+Mono:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=DM+Mono:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
+<noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=DM+Mono:wght@300;400;500&display=swap">
+</noscript>
 <!-- Privacy-friendly analytics by Plausible (no cookies, GDPR-compliant) -->
 <script async src="https://plausible.io/js/pa-IQIBlETfvM5eOFGPGg27a.js"></script>
 <script>
@@ -146,38 +151,11 @@ body {
 }
 .mh-tab:hover { color: var(--ivory); }
 .mh-tab:hover::after { transform: scaleX(1); }
-.mh-tab.is-coming {
-  color: rgba(244, 236, 211, 0.3);
-  cursor: default;
-}
-.mh-tab.is-coming:hover { color: rgba(244, 236, 211, 0.5); }
-.mh-tab.is-coming:hover::after { transform: scaleX(0); }
-.mh-tab.is-coming::before {
-  content: '— coming soon';
-  position: absolute;
-  top: -32px;
-  left: 50%;
-  transform: translateX(-50%) translateY(4px);
-  font-family: var(--font-mono);
-  font-style: normal;
-  font-weight: 500;
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--champagne-fonce);
-  background: var(--band-bg);
-  border: 1px dashed var(--champagne-fonce);
-  padding: 3px 7px;
-  white-space: nowrap;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 250ms cubic-bezier(0.34, 1.4, 0.64, 1), transform 250ms cubic-bezier(0.34, 1.4, 0.64, 1);
-}
-.mh-tab.is-coming:hover::before,
-.mh-tab.is-coming:focus-visible::before {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
-}
+
+
+
+
+
 /* Toggle langue FR · EN */
 .mh-lang-toggle {
   display: inline-flex; align-items: center; gap: 6px;
@@ -282,24 +260,8 @@ body {
   transform-origin: left center;
   transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
 }
-.mh-drawer-tab.is-coming {
-  color: rgba(244, 236, 211, 0.4);
-  font-size: 20px;
-  font-weight: 400;
-  cursor: default;
-}
-.mh-drawer-tab-stamp {
-  font-family: var(--font-mono);
-  font-style: normal;
-  font-weight: 500;
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--champagne-fonce);
-  border: 1px dashed var(--champagne-fonce);
-  padding: 3px 7px;
-  white-space: nowrap;
-}
+
+
 .mh-drawer-divider {
   height: 1px;
   background: rgba(212, 178, 117, 0.18);
@@ -703,10 +665,11 @@ body {
   .footer-meta, .footer-cta { text-align: left; align-items: flex-start; }
 }
 </style>
+
 </head>
 <body>
 
-<!-- SVG sprite : feather-bauhaus utilisé dans le footer -->
+<!-- SVG sprite: feather-bauhaus used in the footer -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="feather-bauhaus" viewBox="0 0 64 240">
@@ -735,18 +698,15 @@ body {
   </defs>
 </svg>
 
-<!-- HEADER STICKY (sans sous-menu d'anchors — page utilitaire) -->
+<!-- STICKY HEADER (no anchor submenu — utility page) -->
 <header class="mh-header" id="mh-header" aria-label="Main navigation">
   <div class="mh-row1">
     <a class="mh-logo" href="index.html" aria-label="Maat — home">Ma<span class="mh-logo-macron">a</span>t</a>
     <nav class="mh-tabs-wrap" aria-label="Pages">
       <ul class="mh-tabs">
-        <li>
-          <a class="mh-tab" href="index.html">CRO Audit</a>
-        </li>
-        <li>
-          <span class="mh-tab is-coming" role="link" aria-disabled="true" tabindex="0">Conversion Messaging</span>
-        </li>
+        <li><a class="mh-tab" href="au-clair/index.html">Au Clair</a></li>
+        <li><a class="mh-tab" href="aplomb/index.html">d'Aplomb</a></li>
+        <li><a class="mh-tab" href="index.html#sur-mesure">Bespoke</a></li>
       </ul>
     </nav>
     <span class="mh-lang-toggle" aria-label="Langue / Language">
@@ -761,15 +721,10 @@ body {
 
 <aside class="mh-drawer" id="mh-drawer" aria-hidden="true">
   <ul class="mh-drawer-tabs">
-    <li>
-      <a class="mh-drawer-tab" href="index.html">CRO Audit</a>
-    </li>
-    <li>
-      <span class="mh-drawer-tab is-coming" role="link" aria-disabled="true">
-        Conversion Messaging
-        <span class="mh-drawer-tab-stamp">— coming soon</span>
-      </span>
-    </li>
+    <li><a class="mh-drawer-tab" href="index.html">Home</a></li>
+    <li><a class="mh-drawer-tab" href="au-clair/index.html">Au Clair</a></li>
+    <li><a class="mh-drawer-tab" href="aplomb/index.html">d'Aplomb</a></li>
+    <li><a class="mh-drawer-tab" href="index.html#sur-mesure">Bespoke</a></li>
   </ul>
   <div class="mh-drawer-divider" aria-hidden="true"></div>
   <a class="mh-drawer-cta" href="index.html#booking">Book a call ↗</a>
@@ -780,7 +735,7 @@ body {
   </div>
 </aside>
 
-<!-- MAIN — contenu mentions légales -->
+<!-- MAIN — legal notice content -->
 <main class="legal-page" id="top">
   <div class="legal-container">
     <span class="chapter-mark on-dark legal-mark">/ legal notice</span>
@@ -936,21 +891,23 @@ body {
   </div>
 </main>
 
-<!-- FOOTER (cohérent avec index.html, lien Mentions légales en page actuelle) -->
+<!-- FOOTER (consistent with index.html, Legal notice link marked as current page) -->
 <footer class="footer">
   <div class="footer-top">
     <svg class="footer-feather" aria-hidden="true"><use href="#feather-bauhaus"/></svg>
     <div class="footer-signature">
       <p class="footer-tagline">Conversion audits <em>for brands</em><br/>with better things to do than guess.</p>
       <p class="footer-thesis">Conversion is a matter of alignment.</p>
-      <p class="footer-definition"><strong>“Maât”</strong> is the principle of balance and truth. We believe conversion can’t be forced: it emerges when promise, experience, and expectations finally align.</p>
+      <p class="footer-definition"><strong>“Maât”</strong> is the principle of balance and truth. We believe conversion can’t be forced: it emerges when promise, experience and expectation finally align.</p>
     </div>
   </div>
   <nav class="footer-sitemap" aria-label="Internal site navigation">
-    <a href="index.html#demarche">Approach</a>
-    <a href="index.html#methodes">Methods</a>
-    <a href="index.html#livrables">Deliverables</a>
-    <a href="index.html#binome">Team</a>
+    <a href="index.html#offres">Offers</a>
+    <a href="au-clair/index.html">Au Clair</a>
+    <a href="aplomb/index.html">d'Aplomb</a>
+    <a href="index.html#sur-mesure">Bespoke</a>
+    <a href="index.html#methodes">Method</a>
+    <a href="index.html#a-propos">About</a>
     <a href="index.html#booking">Book</a>
   </nav>
   <div class="footer-bottom">
@@ -972,7 +929,7 @@ body {
 
 <script>
 (function() {
-  // ─── Calendly popup : all "Book a call" CTAs open it ───
+  // ─── Calendly popup : tous les CTAs "Réserver un échange" l'ouvrent ───
   const CALENDLY_URL = 'https://calendly.com/annesophieroux-maat/30min?primary_color=D4B275&background_color=08041A&text_color=F4ECD3&hide_event_type_details=1&hide_gdpr_banner=1';
   function openCalendly(e) {
     e.preventDefault();
@@ -1008,7 +965,7 @@ body {
       drawer.classList.toggle('is-open', open);
       drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
       drawerToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      drawerToggle.textContent = open ? 'Fermer' : 'Menu';
+      drawerToggle.textContent = open ? 'Close' : 'Menu';
     };
     drawerToggle.addEventListener('click', () => setDrawer(!drawer.classList.contains('is-open')));
     drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
