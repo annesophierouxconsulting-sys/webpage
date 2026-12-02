@@ -1953,6 +1953,9 @@ body {
 .offre-card-foot { margin-top: auto; padding-top: 20px; border-top: 1px solid rgba(20, 16, 42, 0.1); }
 .offre-card-price { font-family: var(--font-display); font-size: 28px; line-height: 1; color: var(--ink); margin: 0 0 8px; }
 .offre-card-scope { font-family: var(--font-body); font-style: italic; font-size: 14.5px; line-height: 1.45; color: var(--ink-mute); margin: 0 0 20px; }
+.offre-card-checks { list-style: none; margin: 4px 0 22px; padding: 0; display: grid; gap: 6px; }
+.offre-card-checks li { position: relative; padding-left: 24px; font-family: var(--font-body); font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
+.offre-card-checks li::before { content: "✔"; position: absolute; left: 0; top: 0; color: var(--champagne-fonce); font-size: 13px; line-height: 1.6; }
 .offre-card-link {
   display: inline-block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
   color: var(--champagne-fonce); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 4px;
@@ -2178,10 +2181,14 @@ body {
       <p class="offre-card-name">Au Clair</p>
       <h3 class="offre-card-hook">Vous vendez votre expertise.</h3>
       <p class="offre-card-target">Pour les indépendants&nbsp;: coachs, formateurs, consultants…</p>
-      <p class="offre-card-desc">Votre page de vente passée au crible, un plan d'optimisation concret et une refonte maquettée pour mieux faire comprendre votre valeur et convertir.</p>
+      <p class="offre-card-desc">Votre page de vente passée au crible, un plan d'optimisation concret, et une refonte maquettée pour mieux faire comprendre votre valeur et convertir.</p>
       <div class="offre-card-foot">
         <p class="offre-card-price">À partir de 650&nbsp;€</p>
-        <p class="offre-card-scope">Audit de votre page + recommandations priorisées + refonte maquettée &amp; simulation mobile</p>
+        <ul class="offre-card-checks">
+          <li>Audit de votre page</li>
+          <li>Recommandations priorisées</li>
+          <li>Refonte maquettée &amp; simulation mobile</li>
+        </ul>
         <a class="offre-card-link" href="au-clair/index.html">Découvrir Au Clair →</a>
       </div>
     </article>
@@ -2189,10 +2196,14 @@ body {
       <p class="offre-card-name">d'Aplomb</p>
       <h3 class="offre-card-hook">Vous vendez des produits en ligne.</h3>
       <p class="offre-card-target">Pour les petites marques engagées.</p>
-      <p class="offre-card-desc">Un diagnostic de votre site e-commerce, un plan d'optimisation priorisé pour améliorer l'ensemble du parcours d'achat et la refonte maquettée d'une page clé.</p>
+      <p class="offre-card-desc">Un diagnostic de votre site e-commerce, un plan d'optimisation priorisé pour améliorer l'ensemble du parcours d'achat, et la refonte maquettée d'une page clé.</p>
       <div class="offre-card-foot">
         <p class="offre-card-price">1&nbsp;200&nbsp;€</p>
-        <p class="offre-card-scope">Audit complet de votre site &amp; tunnel d'achat + plan d'action priorisé + refonte maquettée &amp; simulation mobile</p>
+        <ul class="offre-card-checks">
+          <li>Audit complet de votre site &amp; tunnel d'achat</li>
+          <li>Plan d'action priorisé</li>
+          <li>Refonte maquettée &amp; simulation mobile</li>
+        </ul>
         <a class="offre-card-link" href="aplomb/index.html">Découvrir d'Aplomb →</a>
       </div>
     </article>
