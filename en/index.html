@@ -3068,6 +3068,69 @@ body {
   .mh-logo { font-size: 26px; }
   .mh-header.is-scrolled .mh-logo { font-size: 22px; }
 }
+
+/* ============================================================
+   HOME — offers
+   ============================================================ */
+.offres-section { background: var(--paper); padding: clamp(72px, 9vw, 120px) 6%; position: relative; }
+.offres-head { max-width: 1080px; margin: 0 auto clamp(32px, 4vw, 48px); }
+.offres-head h2 {
+  font-family: var(--font-display); font-weight: 400;
+  font-size: clamp(30px, 4vw, 48px); line-height: 1.08; margin: 0; color: var(--ink);
+  font-variation-settings: "opsz" 72;
+}
+.offres-head h2 em { font-style: italic; color: var(--champagne-fonce); }
+
+.offres-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.offre-card {
+  display: flex; flex-direction: column;
+  background: rgba(255, 255, 255, 0.45); border: 1px solid rgba(20, 16, 42, 0.12);
+  padding: clamp(28px, 3.4vw, 40px);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.offre-card:hover { border-color: var(--champagne-fonce); transform: translateY(-2px); }
+.offre-card-name {
+  font-family: var(--font-display); font-style: italic; font-size: 30px; line-height: 1;
+  color: var(--champagne-fonce); margin: 0 0 18px; font-variation-settings: "opsz" 60;
+}
+.offre-card-hook {
+  font-family: var(--font-display); font-weight: 400; font-size: clamp(22px, 2.4vw, 26px); line-height: 1.2;
+  margin: 0 0 8px; color: var(--ink); font-variation-settings: "opsz" 48;
+}
+.offre-card-target { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin: 0 0 18px; }
+.offre-card-desc { font-family: var(--font-body); font-size: 16px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 24px; }
+.offre-card-foot { margin-top: auto; padding-top: 20px; border-top: 1px solid rgba(20, 16, 42, 0.1); }
+.offre-card-price { font-family: var(--font-display); font-size: 28px; line-height: 1; color: var(--ink); margin: 0 0 8px; }
+.offre-card-scope { font-family: var(--font-body); font-style: italic; font-size: 14.5px; line-height: 1.45; color: var(--ink-mute); margin: 0 0 20px; }
+.offre-card-link {
+  display: inline-block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--champagne-fonce); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 4px;
+}
+.offre-card-link:hover { color: var(--ink); }
+
+/* Custom: third door, quieter but full width */
+.offre-sur-mesure {
+  max-width: 1080px; margin: 24px auto 0;
+  display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: end;
+  background: var(--band-bg); color: var(--ivory);
+  padding: clamp(28px, 3.4vw, 40px);
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+.on-dark.offre-card-name { color: var(--champagne); font-size: 26px; }
+.on-dark.offre-card-hook { color: var(--ivory); }
+.offre-sur-mesure-desc { font-family: var(--font-body); font-size: 15.5px; line-height: 1.6; color: rgba(244, 236, 211, 0.75); margin: 0; }
+.offre-sur-mesure-why { margin: 16px 0 0; font-family: var(--font-display); font-style: italic; font-size: 17px; line-height: 1.5; color: var(--ivory); }
+.offre-sur-mesure-why span { color: var(--champagne); }
+.offre-sur-mesure-side { border-left: 1px solid rgba(212, 178, 117, 0.25); padding-left: clamp(20px, 3vw, 36px); }
+.on-dark.offre-card-price { color: var(--ivory); font-size: 24px; }
+.on-dark.offre-card-scope { color: rgba(244, 236, 211, 0.55); }
+.on-dark.offre-card-link { color: var(--champagne); }
+.on-dark.offre-card-link:hover { color: var(--ivory); }
+
+@media (max-width: 820px) {
+  .offres-grid, .offre-sur-mesure { grid-template-columns: 1fr; }
+  .offre-sur-mesure-side { border-left: none; padding-left: 0; border-top: 1px solid rgba(212, 178, 117, 0.25); padding-top: 20px; }
+}
 </style>
 </head>
 <body>
@@ -3205,6 +3268,50 @@ body {
   <p class="synth-desc">You leave with a CRO roadmap designed to turn more visitors into customers.</p>
   <p class="synth-tag">— Tailored to your scope.</p>
   <div class="synth-closing-line" aria-hidden="true"></div>
+</section>
+
+<!-- 2bis — OFFERS -->
+<section class="offres-section reveal" id="offres" data-cta-theme="light">
+  <div class="offres-head">
+    <h2>Three offers, <em>one standard.</em></h2>
+  </div>
+  <div class="offres-grid">
+    <article class="offre-card">
+      <p class="offre-card-name">Au Clair</p>
+      <h3 class="offre-card-hook">You sell your expertise.</h3>
+      <p class="offre-card-target">For independents: coaches, trainers, consultants…</p>
+      <p class="offre-card-desc">Your sales page put under the microscope, a concrete optimization plan and a redesign mockup to make your value clearer and convert more.</p>
+      <div class="offre-card-foot">
+        <p class="offre-card-price">From €650</p>
+        <p class="offre-card-scope">Audit of your page + prioritized recommendations + redesign mockup &amp; mobile simulation</p>
+        <a class="offre-card-link" href="../au-clair/index.html" hreflang="fr">Discover Au Clair (in French) →</a>
+      </div>
+    </article>
+    <article class="offre-card">
+      <p class="offre-card-name">d'Aplomb</p>
+      <h3 class="offre-card-hook">You sell products online.</h3>
+      <p class="offre-card-target">For small, purpose-driven brands.</p>
+      <p class="offre-card-desc">A diagnosis of your e-commerce site, a prioritized optimization plan to improve the whole purchase journey and a redesign mockup of one key page.</p>
+      <div class="offre-card-foot">
+        <p class="offre-card-price">€1,200</p>
+        <p class="offre-card-scope">Full audit of your site &amp; checkout funnel + prioritized action plan + redesign mockup &amp; mobile simulation</p>
+        <a class="offre-card-link" href="../aplomb/index.html" hreflang="fr">Discover d'Aplomb (in French) →</a>
+      </div>
+    </article>
+  </div>
+  <article class="offre-sur-mesure" id="sur-mesure">
+    <div class="offre-sur-mesure-main">
+      <p class="offre-card-name on-dark">Custom</p>
+      <h3 class="offre-card-hook on-dark">A marketing team, traffic, testing challenges?</h3>
+      <p class="offre-sur-mesure-desc">A CRO audit built with you, using the methods that fit your challenges: UX diagnosis, analysis of your data and its reliability, behavioral analysis, user testing, surveys and/or customer interviews — followed by a roadmap prioritized by effort and impact, plus A/B test recommendations designed for experimentation. In collaboration with Florent Kiecken (SDLV), UX and CRO expert.</p>
+      <p class="offre-sur-mesure-why">A single signal is still a hypothesis. Several signals that converge become <span>a certainty</span>.</p>
+    </div>
+    <div class="offre-sur-mesure-side">
+      <p class="offre-card-price on-dark">On quote</p>
+      <p class="offre-card-scope on-dark">1 to 6 weeks depending on scope</p>
+      <a class="offre-card-link on-dark" href="#booking">Let's talk about your context →</a>
+    </div>
+  </article>
 </section>
 
 <!-- 3 — SPLIT -->
