@@ -2048,6 +2048,12 @@ body {
 .offre-sur-mesure-why { margin: 16px 0 0; font-family: var(--font-display); font-style: italic; font-size: 17px; line-height: 1.5; color: var(--ivory); }
 .offre-sur-mesure-why b { font-weight: 500; }
 .offre-sur-mesure-why span { color: var(--champagne); }
+.offre-sur-mesure-methods { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
+.offre-sur-mesure-methods li { position: relative; padding-left: 24px; font-family: var(--font-body); font-size: 15.5px; line-height: 1.5; color: rgba(244, 236, 211, 0.75); }
+.offre-sur-mesure-methods li::before { content: "→"; position: absolute; left: 0; top: 0; color: var(--champagne); }
+.offre-sur-mesure-result { position: relative; margin: 16px 0 0; padding-left: 24px; font-family: var(--font-body); font-size: 15.5px; line-height: 1.55; color: var(--ivory); }
+.offre-sur-mesure-result::before { content: "✔"; position: absolute; left: 0; top: 0; color: var(--champagne); font-size: 13px; line-height: 1.85; }
+.offre-sur-mesure-collab { margin-top: 16px; }
 
 /* Resserre l'espace entre la méthode et le témoignage */
 .travail-section { padding-bottom: clamp(40px, 5vw, 64px); }
@@ -2214,7 +2220,16 @@ body {
     <div class="offre-sur-mesure-main">
       <p class="offre-card-name on-dark">Custom</p>
       <h3 class="offre-card-hook on-dark">A marketing team, traffic, testing challenges?</h3>
-      <p class="offre-sur-mesure-desc">A CRO audit built with you, using the methods that fit your challenges: UX diagnosis, analysis of your data and its reliability, behavioral analysis, user testing, surveys and/or customer interviews — followed by a roadmap prioritized by effort and impact, plus A/B test recommendations designed for experimentation. In collaboration with Florent Kiecken (SDLV), UX and CRO expert.</p>
+      <p class="offre-sur-mesure-desc">A CRO audit built with you, using the methods that fit your challenges:</p>
+      <ul class="offre-sur-mesure-methods">
+        <li>UX diagnosis</li>
+        <li>Analysis of your data and its reliability, your site's performance and your purchase funnel</li>
+        <li>Behavioral analysis (session recordings and heatmaps)</li>
+        <li>User testing</li>
+        <li>Surveys and/or customer interviews</li>
+      </ul>
+      <p class="offre-sur-mesure-result">Get a roadmap prioritized by effort and impact, plus A/B test recommendations designed for experimentation. Delivered with an illustrated summary and a live debrief.</p>
+      <p class="offre-sur-mesure-desc offre-sur-mesure-collab">In collaboration with Florent Kiecken (SDLV), UX and CRO expert.</p>
       <p class="offre-sur-mesure-why">A single signal is still a hypothesis. Several signals that converge become <span>a certainty</span>.</p>
     </div>
     <div class="offre-sur-mesure-side">
