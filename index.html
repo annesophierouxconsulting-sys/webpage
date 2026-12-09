@@ -2047,6 +2047,12 @@ body {
 .offre-sur-mesure-why { margin: 16px 0 0; font-family: var(--font-display); font-style: italic; font-size: 17px; line-height: 1.5; color: var(--ivory); }
 .offre-sur-mesure-why b { font-weight: 500; }
 .offre-sur-mesure-why span { color: var(--champagne); }
+.offre-sur-mesure-methods { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
+.offre-sur-mesure-methods li { position: relative; padding-left: 24px; font-family: var(--font-body); font-size: 15.5px; line-height: 1.5; color: rgba(244, 236, 211, 0.75); }
+.offre-sur-mesure-methods li::before { content: "→"; position: absolute; left: 0; top: 0; color: var(--champagne); }
+.offre-sur-mesure-result { position: relative; margin: 16px 0 0; padding-left: 24px; font-family: var(--font-body); font-size: 15.5px; line-height: 1.55; color: var(--ivory); }
+.offre-sur-mesure-result::before { content: "✔"; position: absolute; left: 0; top: 0; color: var(--champagne); font-size: 13px; line-height: 1.85; }
+.offre-sur-mesure-collab { margin-top: 16px; }
 
 /* Resserre l'espace entre la méthode et le témoignage */
 .travail-section { padding-bottom: clamp(40px, 5vw, 64px); }
@@ -2212,7 +2218,16 @@ body {
     <div class="offre-sur-mesure-main">
       <p class="offre-card-name on-dark">Sur-mesure</p>
       <h3 class="offre-card-hook on-dark">Une équipe marketing, du trafic, des enjeux de tests&nbsp;?</h3>
-      <p class="offre-sur-mesure-desc">Audit CRO construit avec vous, avec les méthodes utiles à vos enjeux&nbsp;: diagnostic UX, analyse de vos données et de leur fiabilité, analyse comportementale, tests utilisateurs, sondages et/ou interviews clients — puis une feuille de route priorisée par effort et impact + des recommandations d'A/B tests pensées pour de l'expérimentation. En collaboration avec Florent Kiecken (SDLV), expert UX et CRO.</p>
+      <p class="offre-sur-mesure-desc">Audit CRO construit avec vous, avec les méthodes utiles à vos enjeux&nbsp;:</p>
+      <ul class="offre-sur-mesure-methods">
+        <li>Diagnostic UX</li>
+        <li>Analyse de vos données et de leur fiabilité, des performances de votre site et de votre funnel d'achat</li>
+        <li>Analyse comportementale (sessions recordings et heatmaps)</li>
+        <li>Tests utilisateurs</li>
+        <li>Sondages et/ou interviews clients</li>
+      </ul>
+      <p class="offre-sur-mesure-result">Obtenez une feuille de route priorisée par effort et impact + des recommandations d'A/B tests pensées pour de l'expérimentation. Avec synthèse illustrée et restitution orale.</p>
+      <p class="offre-sur-mesure-desc offre-sur-mesure-collab">En collaboration avec Florent Kiecken (SDLV), expert UX et CRO.</p>
       <p class="offre-sur-mesure-why">Un signal isolé reste une hypothèse. Plusieurs signaux qui se recoupent deviennent <span>une certitude</span>.</p>
     </div>
     <div class="offre-sur-mesure-side">
