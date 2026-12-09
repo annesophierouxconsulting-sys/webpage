@@ -1907,9 +1907,12 @@ body {
 }
 
 @media (max-width: 900px) {
-  .mh-row1 { padding: 14px 5%; grid-template-columns: auto auto; }
+  .mh-row1 { padding: 14px 5%; grid-template-columns: 1fr auto auto; }
   .mh-header.is-scrolled .mh-row1 { padding: 14px 5% 12px; }
-  .mh-tabs, .mh-tabs-wrap, .mh-cta, .mh-lang-toggle { display: none; }
+  .mh-tabs, .mh-tabs-wrap, .mh-cta { display: none; }
+  .mh-lang-toggle { margin-right: 14px; font-size: 11px; gap: 8px; }
+  .mh-lang-link { padding: 10px 2px; }
+  .mh-drawer-lang { display: none; }
   .mh-row2 { display: none; }
   .mh-mobile-toggle { display: inline-flex; justify-self: end; }
   .mh-drawer { display: block; }
